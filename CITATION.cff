@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you reference this design, please cite it as below."
+title: "Pulse: Forecast-Driven Ingest & COGS Intelligence on Google Cloud"
+authors:
+  - family-names: Khanna
+    given-names: Vijay
+    affiliation: "Google Cloud"
+version: 1.1.0
+date-released: 2026-12-05
+license: Apache-2.0
+repository-code: "https://github.com/khanna-vijay/pulse-ingest-forecasting-cogs-gcp"
+keywords: [google-cloud, finops, forecasting, timesfm, bigquery-ml, bigtable, materialized-views, anomaly-detection, siem, gemini]
